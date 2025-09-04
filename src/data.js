@@ -1,0 +1,60 @@
+export const teamMembers = [
+  { id: 1, name: 'John Doe', role: 'Project Manager' },
+  { id: 2, name: 'Jane Smith', role: 'Frontend Developer' },
+  { id: 3, name: 'Peter Jones', role: 'Backend Developer' },
+  { id: 4, name: 'Alice Williams', role: 'UI/UX Designer' },
+];
+
+export const projects = [
+  {
+    id: 1,
+    name: 'E-commerce Website',
+    description: 'A full-featured e-commerce platform.',
+    startDate: '2024-01-15',
+    endDate: '2024-06-30',
+    status: 'Active',
+    progress: 60,
+    tasks: [
+      { id: 1, name: 'Design homepage', description: 'Create a modern and responsive design for the homepage.', pic: 4, deadline: '2024-02-15', status: 'Done' },
+      { id: 2, name: 'Develop product catalog', description: 'Implement the product listing and detail pages.', pic: 2, deadline: '2024-03-31', status: 'In Progress' },
+      { id: 3, name: 'Set up payment gateway', description: 'Integrate Stripe for payment processing.', pic: 3, deadline: '2024-04-30', status: 'To Do' },
+    ],
+    team: [1, 2, 3, 4],
+  },
+  {
+    id: 2,
+    name: 'Mobile Banking App',
+    description: 'A native mobile app for online banking.',
+    startDate: '2024-02-01',
+    endDate: '2024-09-30',
+    status: 'Active',
+    progress: 25,
+    tasks: [
+        { id: 1, name: 'User authentication', description: 'Implement secure login and registration.', pic: 3, deadline: '2024-03-15', status: 'Done' },
+        { id: 2, name: 'Fund transfer feature', description: 'Allow users to transfer funds between accounts.', pic: 3, deadline: '2024-05-31', status: 'To Do' },
+    ],
+    team: [1, 3],
+  },
+  {
+    id: 3,
+    name: 'Internal CRM System',
+    description: 'A system to manage customer relationships.',
+    startDate: '2023-11-01',
+    endDate: '2024-04-30',
+    status: 'Overdue',
+    progress: 90,
+    tasks: [],
+    team: [1, 2],
+  },
+  {
+    id: 4,
+    name: 'Marketing Website',
+    description: 'A new website for the marketing department.',
+    startDate: '2024-03-15',
+    endDate: '2024-05-15',
+    status: 'Completed',
+    progress: 100,
+    tasks: [],
+    team: [1, 4],
+  },
+];
