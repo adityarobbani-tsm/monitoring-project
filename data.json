@@ -1,0 +1,58 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "name": "Website Redesign",
+      "description": "Redesigning the corporate website for a more modern look and feel.",
+      "startDate": "2024-01-15",
+      "endDate": "2024-06-30",
+      "status": "active",
+      "tasks": [
+        { "id": 1, "name": "Initial Design Mockups", "description": "Create wireframes and mockups for key pages.", "pic": "Alice", "deadline": "2024-02-28", "status": "done" },
+        { "id": 2, "name": "Frontend Development", "description": "Code the HTML, CSS, and JS for the new design.", "pic": "Bob", "deadline": "2024-05-31", "status": "in_progress" },
+        { "id": 3, "name": "Backend Integration", "description": "Connect the frontend to the CMS.", "pic": "Charlie", "deadline": "2024-06-15", "status": "todo" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Mobile App Development",
+      "description": "Develop a new mobile app for iOS and Android.",
+      "startDate": "2024-03-01",
+      "endDate": "2024-09-30",
+      "status": "active",
+      "tasks": [
+        { "id": 4, "name": "User Stories and Flows", "description": "Define user stories and create flow diagrams.", "pic": "Alice", "deadline": "2024-03-31", "status": "done" },
+        { "id": 5, "name": "API Development", "description": "Build the necessary APIs to support the app.", "pic": "David", "deadline": "2024-06-30", "status": "in_progress" }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Marketing Campaign",
+      "description": "Q3 marketing campaign to boost sales.",
+      "startDate": "2024-07-01",
+      "endDate": "2024-09-30",
+      "status": "pending",
+      "tasks": []
+    },
+    {
+      "id": 4,
+      "name": "Data Center Migration",
+      "description": "Migrate all servers to a new data center.",
+      "startDate": "2023-10-01",
+      "endDate": "2024-03-31",
+      "status": "completed",
+      "tasks": [
+        { "id": 6, "name": "Server Setup", "description": "Set up new servers in the data center.", "pic": "Eve", "deadline": "2023-12-31", "status": "done" },
+        { "id": 7, "name": "Data Migration", "description": "Migrate all data to the new servers.", "pic": "Frank", "deadline": "2024-02-29", "status": "done" }
+      ]
+    }
+  ],
+  "teamMembers": [
+    { "id": 1, "name": "Alice" },
+    { "id": 2, "name": "Bob" },
+    { "id": 3, "name": "Charlie" },
+    { "id": 4, "name": "David" },
+    { "id": 5, "name": "Eve" },
+    { "id": 6, "name": "Frank" }
+  ]
+}

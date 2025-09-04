@@ -1,0 +1,37 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.navbar {
+    margin-bottom: 2rem;
+}
+
+.card-header h5 {
+    font-size: 1.25rem;
+}
+
+.project-card {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0,0,0,.1);
+}
+
+.status-badge {
+    font-size: 0.8em;
+    padding: 0.4em 0.6em;
+}
+
+.overdue {
+    color: #dc3545;
+    font-weight: bold;
+}
+
+.task-list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
